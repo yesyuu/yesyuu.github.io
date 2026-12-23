@@ -1,9 +1,9 @@
 
-## 視頻一区<a rel="nofollow noopener" href="http://brbc82.jnnq36.bdcdn.zjyxqb.cn/zz/mkdg61?Crwx" target="_blank">点击进入</a>
+## 視頻一区<a rel="nofollow noopener" href="http://vtqb43.jrsc99.bdcdn.zjyxqb.cn/zz/xxym88?DRae" target="_blank">点击进入</a>
 
 ## 涩漫<a rel="nofollow noopener" href="https://eyqdoleabw8.com/ui/comics/main?code=qiuq001260118" target="_blank">点击进入</a>
 
-## 視頻二区<a rel="nofollow noopener" href="https://cdn.yixiaozu.com/prod/seller/userInfo/kP7iW9vJ0nH2sT4tL6aE5fY4jC0pM1mD.html?code=fvkps03f" target="_blank">点击进入</a>
+## 視頻二区<a rel="nofollow noopener" href="https://d6.music.126.net/MTgxNTUyMzAzMjY%3D/f0d68f4e350253c1438ab1fde9f5615c?code=1wrwk0nk" target="_blank">点击进入</a>
 
 
 
